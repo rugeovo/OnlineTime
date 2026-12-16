@@ -1,0 +1,25 @@
+name: Notify PixelAtelier Wiki
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+
+permissions: {}
+
+jobs:
+  notify:
+    if: github.repository == 'rugeovo/OnlineTime'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Trigger the Wiki deployment
+        env:
+          GH_TOKEN: ${{ secrets.PIXELATELIER_ACTIONS_TOKEN }}
+        run: |
+          if [[ -z "$GH_TOKEN" ]]; then
+            echo "::warning::PIXELATELIER_ACTIONS_TOKEN is unset. PixelAtelier will use its scheduled check."
+            exit 0
+          fi
+          gh workflow run wiki.yml --repo rugeovo/PixelAtelier --ref main
