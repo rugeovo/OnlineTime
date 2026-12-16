@@ -1,10 +1,10 @@
 import io.izzel.taboolib.gradle.*
-import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
+import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
     java
-    id("io.izzel.taboolib") version "2.0.23"
-    kotlin("jvm") version "1.9.21"
+    id("io.izzel.taboolib") version "3.0.4"
+    kotlin("jvm") version "2.5.0"
 }
 
 taboolib {
@@ -16,17 +16,21 @@ taboolib {
             BukkitUtil,
             BukkitNMSUtil,
             Database,
-            PtcObject
+            Ptc
         )
     }
     version {
-        taboolib = "6.2.4-abd325ee"
+        taboolib = "6.5.0-3d05d45"
+        kotlin = "2.5.0"
         coroutines = "1.8.1"
     }
 }
 
 repositories {
     mavenCentral()
+    maven("https://repo.tabooproject.org/repository/releases/") {
+        name = "TabooLib"
+    }
 }
 
 dependencies {
@@ -36,18 +40,18 @@ dependencies {
     compileOnly(fileTree("libs"))
 }
 
+java {
+    sourceCompatibility = JavaVersion.VERSION_1_8
+    targetCompatibility = JavaVersion.VERSION_1_8
+}
+
 tasks.withType<JavaCompile> {
     options.encoding = "UTF-8"
 }
 
-tasks.withType<KotlinCompile> {
-    kotlinOptions {
-        jvmTarget = "1.8"
-        freeCompilerArgs = listOf("-Xjvm-default=all")
+tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile> {
+    compilerOptions {
+        jvmTarget.set(JvmTarget.JVM_1_8)
+        freeCompilerArgs.add("-jvm-default=no-compatibility")
     }
-}
-
-configure<JavaPluginConvention> {
-    sourceCompatibility = JavaVersion.VERSION_1_8
-    targetCompatibility = JavaVersion.VERSION_1_8
 }

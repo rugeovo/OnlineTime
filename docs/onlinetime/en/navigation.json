@@ -1,0 +1,139 @@
+{
+  "title": "OnlineTime",
+  "tree": [
+    {
+      "id": "0",
+      "title": "Update Log",
+      "parentId": null,
+      "order": -1,
+      "level": 0,
+      "markdownId": "update-log"
+    },
+    {
+      "id": "1",
+      "title": "Introduction",
+      "parentId": null,
+      "order": 0,
+      "level": 0,
+      "markdownId": "intro"
+    },
+    {
+      "id": "2",
+      "title": "Installation & Quick Start",
+      "parentId": null,
+      "order": 1,
+      "level": 0,
+      "markdownId": "install"
+    },
+    {
+      "id": "3",
+      "title": "Features",
+      "parentId": null,
+      "order": 2,
+      "level": 0,
+      "markdownId": "features"
+    },
+    {
+      "id": "4",
+      "title": "Commands",
+      "parentId": null,
+      "order": 3,
+      "level": 0,
+      "markdownId": "commands"
+    },
+    {
+      "id": "5",
+      "title": "Permissions",
+      "parentId": null,
+      "order": 4,
+      "level": 0,
+      "markdownId": "perms"
+    },
+    {
+      "id": "6",
+      "title": "Global Configuration",
+      "parentId": null,
+      "order": 5,
+      "level": 0,
+      "markdownId": "global-config"
+    },
+    {
+      "id": "network",
+      "title": "Network Setup",
+      "parentId": "6",
+      "order": 0,
+      "level": 1,
+      "markdownId": "network"
+    },
+    {
+      "id": "upgrade",
+      "title": "Storage & Upgrades",
+      "parentId": "6",
+      "order": 1,
+      "level": 1,
+      "markdownId": "upgrade"
+    },
+    {
+      "id": "7",
+      "title": "Placeholders",
+      "parentId": null,
+      "order": 6,
+      "level": 0,
+      "markdownId": "placeholders"
+    },
+    {
+      "id": "8",
+      "title": "FAQ",
+      "parentId": null,
+      "order": 7,
+      "level": 0,
+      "markdownId": "faq"
+    }
+  ],
+  "documents": {
+    "update-log": {
+      "id": "update-log",
+      "title": "Update Log"
+    },
+    "intro": {
+      "id": "intro",
+      "title": "Introduction"
+    },
+    "install": {
+      "id": "install",
+      "title": "Installation & Quick Start"
+    },
+    "features": {
+      "id": "features",
+      "title": "Features"
+    },
+    "commands": {
+      "id": "commands",
+      "title": "Commands"
+    },
+    "perms": {
+      "id": "perms",
+      "title": "Permissions"
+    },
+    "global-config": {
+      "id": "global-config",
+      "title": "Global Configuration"
+    },
+    "network": {
+      "id": "network",
+      "title": "Network Setup"
+    },
+    "upgrade": {
+      "id": "upgrade",
+      "title": "Storage & Upgrades"
+    },
+    "placeholders": {
+      "id": "placeholders",
+      "title": "Placeholders"
+    },
+    "faq": {
+      "id": "faq",
+      "title": "FAQ"
+    }
+  }
+}

@@ -54,8 +54,8 @@ plugins/OnlineTime/config.yml
 ```yaml
 # 数据库基本配置
 database:
-  # 是否启用数据库
-  # 强烈推荐启用，否则数据在服务器重启后会丢失
+  # 是否使用 MySQL
+  # false 使用插件目录下的 SQLite 文件 data.db
   enable: true
 
   # 数据库主机地址
@@ -223,15 +223,9 @@ database:
 # 查看日志确认数据库连接成功
 ```
 
-### 4.4 群组服常见误区
+### 4.4 升级群组服
 
-❌ **错误理解：** "玩家可能同时在多个子服在线，会导致数据冲突"
-✅ **正确理解：** 玩家只能同时在一个子服在线，不存在并发写入冲突
-
-❌ **错误配置：** 每个子服使用不同的数据库名
-✅ **正确配置：** 所有子服使用相同的数据库名（如 `minecraft_online`）
-
----
+先停止共享该数据库的全部旧版实例，再启动新版。新版首次启动会为现有表建立唯一索引。升级步骤和重复记录检查见[设计与升级说明](DESIGN.md)。
 
 ## 常见问题
 
@@ -257,11 +251,11 @@ database:
 ### Q2：数据在服务器重启后丢失
 
 **原因：**
-- 数据库未启用（`enable: false`）
+- 更改了存储模式或数据库地址
 - 数据库连接失败
 
 **解决方案：**
-1. 检查 `config.yml` 中 `database.enable` 是否为 `true`
+1. 确认新旧启动使用同一存储模式和同一个数据库。SQLite 文件为插件目录下的 `data.db`
 2. 测试数据库连接：
    ```bash
    mysql -h localhost -u root -p
@@ -294,7 +288,7 @@ database:
 
 **解决方案：**
 - 使用最新版本插件（自动使用 Asia/Shanghai 时区）
-- 如需自定义时区，修改 `OnlineTimeFun.kt:55` 中的时区设置
+- 每 20 个服务器 tick 累计一秒。服务器 TPS 下降时，统计速度随之下降
 
 ---
 
@@ -334,32 +328,9 @@ null                    → 缓存未加载，重新登录
 
 ## 高级配置
 
-### 6.1 数据库性能优化
+### 6.1 数据表索引
 
-**创建索引（提升查询速度）：**
-```sql
-USE minecraft;
-
--- 为常用查询字段创建索引
-CREATE INDEX idx_time ON onlineTime(time);
-
--- 查看索引是否生效
-SHOW INDEX FROM onlineTime;
-```
-
-**调整 MySQL 配置（my.cnf / my.ini）：**
-```ini
-[mysqld]
-# 增加连接池大小
-max_connections = 200
-
-# 优化 InnoDB 缓冲池
-innodb_buffer_pool_size = 256M
-
-# 优化查询缓存
-query_cache_size = 64M
-query_cache_type = 1
-```
+插件启动时会确保 `onlineTime` 表有一个由玩家 UUID 和日期组成的唯一索引。MySQL 可用 `SHOW INDEX FROM onlineTime;` 查看索引。
 
 ### 6.2 数据备份
 

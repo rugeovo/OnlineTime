@@ -1,0 +1,139 @@
+{
+  "title": "OnlineTime",
+  "tree": [
+    {
+      "id": "0",
+      "title": "更新日志",
+      "parentId": null,
+      "order": -1,
+      "level": 0,
+      "markdownId": "update-log"
+    },
+    {
+      "id": "1",
+      "title": "简介",
+      "parentId": null,
+      "order": 0,
+      "level": 0,
+      "markdownId": "intro"
+    },
+    {
+      "id": "2",
+      "title": "安装与快速开始",
+      "parentId": null,
+      "order": 1,
+      "level": 0,
+      "markdownId": "install"
+    },
+    {
+      "id": "3",
+      "title": "功能特性",
+      "parentId": null,
+      "order": 2,
+      "level": 0,
+      "markdownId": "features"
+    },
+    {
+      "id": "4",
+      "title": "命令",
+      "parentId": null,
+      "order": 3,
+      "level": 0,
+      "markdownId": "commands"
+    },
+    {
+      "id": "5",
+      "title": "权限",
+      "parentId": null,
+      "order": 4,
+      "level": 0,
+      "markdownId": "perms"
+    },
+    {
+      "id": "6",
+      "title": "全局配置",
+      "parentId": null,
+      "order": 5,
+      "level": 0,
+      "markdownId": "global-config"
+    },
+    {
+      "id": "network",
+      "title": "群组服配置",
+      "parentId": "6",
+      "order": 0,
+      "level": 1,
+      "markdownId": "network"
+    },
+    {
+      "id": "upgrade",
+      "title": "数据表与升级",
+      "parentId": "6",
+      "order": 1,
+      "level": 1,
+      "markdownId": "upgrade"
+    },
+    {
+      "id": "7",
+      "title": "占位符",
+      "parentId": null,
+      "order": 6,
+      "level": 0,
+      "markdownId": "placeholders"
+    },
+    {
+      "id": "8",
+      "title": "常见问题",
+      "parentId": null,
+      "order": 7,
+      "level": 0,
+      "markdownId": "faq"
+    }
+  ],
+  "documents": {
+    "update-log": {
+      "id": "update-log",
+      "title": "更新日志"
+    },
+    "intro": {
+      "id": "intro",
+      "title": "简介"
+    },
+    "install": {
+      "id": "install",
+      "title": "安装与快速开始"
+    },
+    "features": {
+      "id": "features",
+      "title": "功能特性"
+    },
+    "commands": {
+      "id": "commands",
+      "title": "命令"
+    },
+    "perms": {
+      "id": "perms",
+      "title": "权限"
+    },
+    "global-config": {
+      "id": "global-config",
+      "title": "全局配置"
+    },
+    "network": {
+      "id": "network",
+      "title": "群组服配置"
+    },
+    "upgrade": {
+      "id": "upgrade",
+      "title": "数据表与升级"
+    },
+    "placeholders": {
+      "id": "placeholders",
+      "title": "占位符"
+    },
+    "faq": {
+      "id": "faq",
+      "title": "常见问题"
+    }
+  }
+}

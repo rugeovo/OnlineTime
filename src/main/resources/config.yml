@@ -1,7 +1,7 @@
 # 数据库基本配置
 # 群组服要实现数据同步，必须开启数据库并连接到同一个数据库
 database:
-  # 是否启用数据库（单服也建议开启以防数据丢失）
+  # true 使用 MySQL，false 使用插件目录下的 SQLite 文件 data.db
   enable: true
 
   # 数据库主机地址
