@@ -25,4 +25,4 @@ minutes = floor(seconds / 60) % 60
 secondsLeft = seconds % 60
 ```
 
-先判断返回值是否为 `null`，等有数字后再参与运算。
+先判断返回值是否为 `null`，等有数字后再参与运算。在菜单中进行换算或搭建在线领奖界面时，可配合 [InterMenu `menu-js`](intermenu/zh/scripting.md)，详见[插件联动](integrations.md)。

@@ -8,7 +8,7 @@ order: 0
 
 ![OnlineTime 海报](../poster.png)
 
-**OnlineTime** 统计玩家今天在 Minecraft 服务器里在线了多久。您可以把当天累计的小时、分钟或秒数放在计分板、菜单或其他支持 PlaceholderAPI 的位置。
+**OnlineTime** 统计玩家今天在 Minecraft 服务器里在线了多久。您可以把当天累计的小时、分钟或秒数放在计分板、[InterMenu 菜单](intermenu/zh/intro.md)或其他支持 PlaceholderAPI 的位置。
 
 ## 显示效果
 
@@ -22,4 +22,4 @@ order: 0
 
 *   单服可用 [SQLite](global-config.md) 保存到本地文件。
 *   群组服可让各子服连接[同一个 MySQL 库](network.md)。
-*   需要判断是否满 30 分钟时，读取[总秒数](placeholders.md)，达到 `1800` 即满足时长条件。奖励逻辑由接入插件处理。
+*   需要判断是否满 30 分钟时，读取[总秒数](placeholders.md)，达到 `1800` 即满足时长条件。奖励界面与领取防重可配合 [InterMenu](intermenu/zh/intro.md) 与 [InterData](interdata/zh/intro.md) 完成，详见[插件联动](integrations.md)。

@@ -82,10 +82,18 @@
       "markdownId": "placeholders"
     },
     {
+      "id": "integrations",
+      "title": "Plugin Integrations",
+      "parentId": null,
+      "order": 7,
+      "level": 0,
+      "markdownId": "integrations"
+    },
+    {
       "id": "8",
       "title": "FAQ",
       "parentId": null,
-      "order": 7,
+      "order": 8,
       "level": 0,
       "markdownId": "faq"
     }
@@ -130,6 +138,10 @@
     "placeholders": {
       "id": "placeholders",
       "title": "Placeholders"
+    },
+    "integrations": {
+      "id": "integrations",
+      "title": "Plugin Integrations"
     },
     "faq": {
       "id": "faq",

@@ -8,7 +8,7 @@ order: 0
 
 ![OnlineTime Poster](../poster.png)
 
-**OnlineTime** tracks how long a player has been online today. Show total hours, minutes or seconds on a scoreboard, in a menu or anywhere that supports PlaceholderAPI.
+**OnlineTime** tracks how long a player has been online today. Show total hours, minutes or seconds on a scoreboard, in [InterMenu](intermenu/en/intro.md) or anywhere that supports PlaceholderAPI.
 
 ## Example display
 
@@ -22,4 +22,4 @@ Online today: %onlineTime_mm% minutes
 
 *   For one server, store records locally with [SQLite](global-config.md).
 *   For a network, connect all servers to [one MySQL database](network.md).
-*   For a 30-minute reward, check whether [total seconds](placeholders.md) have reached `1800`. Handle delivery in your reward plugin.
+*   For a 30-minute reward, check whether [total seconds](placeholders.md) have reached `1800`. Build the reward UI and claim guard with [InterMenu](intermenu/en/intro.md) and [InterData](interdata/en/intro.md); see [Plugin Integrations](integrations.md).

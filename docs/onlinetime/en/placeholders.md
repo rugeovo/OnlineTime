@@ -25,4 +25,4 @@ minutes = floor(seconds / 60) % 60
 secondsLeft = seconds % 60
 ```
 
-Check for the literal text `null` before doing arithmetic.
+Check for the literal text `null` before doing arithmetic. To format values or build playtime reward menus, combine with [InterMenu `menu-js`](intermenu/en/scripting.md); see [Plugin Integrations](integrations.md).
